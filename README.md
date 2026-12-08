@@ -16,4 +16,4 @@ Os testes foram realizados utilizando ChatGPT, Gemini e Claude.
 
 O arquivo contém os prompts utilizados, as respostas completas geradas pelas LLMs, as recomendações de ferramentas e suas respectivas justificativas.
 
-[Acessar o registro completo dos 27 Testes](RegistroManual_27_Testes_Final.pdf)
+[Acessar o registro completo dos 27 experimentos](RegistroManual_27_Testes_Final.pdf)
